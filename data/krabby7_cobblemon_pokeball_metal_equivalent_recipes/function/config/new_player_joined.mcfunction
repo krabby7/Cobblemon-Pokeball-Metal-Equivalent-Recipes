@@ -1,0 +1,8 @@
+tellraw @s [{"text": " | ","color": "yellow"},{"text":"krabby7's Cobblemon Pokeball Metal Equivalent Recipes","color": "green"},{"text": " | ","color": "yellow"},{"text": "ABOUT","color": "green","hover_event": {"action": "show_text","value": [{"text": "Click to learn about krabby7's Cobblemon Pokeball Metal Equivalent Recipes.\n","color": "white"},{"text": "Executes command \"/trigger krabby7_cobblemon_pokeball_metal_equivalent_recipes.about\"","color": "gray"}]},"click_event": {"action": "run_command","command": "/trigger krabby7_cobblemon_pokeball_metal_equivalent_recipes.about"}},{"text": " | ","color": "yellow"},{"text": "CONFIG","color": "green","hover_event": {"action": "show_text","value": [{"text": "Click to configure krabby7's Cobblemon Pokeball Metal Equivalent Recipes.\n","color": "white"},{"text": "Executes command \"/trigger krabby7_cobblemon_pokeball_metal_equivalent_recipes.config\"","color": "gray"}]},"click_event": {"action": "run_command","command": "/trigger krabby7_cobblemon_pokeball_metal_equivalent_recipes.config"}},{"text": " | ","color": "yellow"}]
+
+# Flag Player as Joined
+scoreboard players set @s krabby7_cobblemon_pokeball_metal_equivalent_recipes.new_player_joined 1
+
+# Enable Triggers
+scoreboard players enable @s krabby7_cobblemon_pokeball_metal_equivalent_recipes.about
+scoreboard players enable @s krabby7_cobblemon_pokeball_metal_equivalent_recipes.config
